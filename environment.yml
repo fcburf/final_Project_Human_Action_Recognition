@@ -1,0 +1,18 @@
+name: ai_ml_final
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy=1.26
+  - scipy
+  - pandas
+  - matplotlib
+  - pip:
+      - mediapipe==0.10.21
+      - opencv-python==4.11.0.86
+      - protobuf==4.25.3
+      - pytubefix
+      - viser
+      - torch==2.14.1

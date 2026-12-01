@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/raw_videos/
+data/test_videos/
+data/dataset/
+results/demo/*.mp4

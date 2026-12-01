@@ -1,0 +1,226 @@
+{
+  "labels": [
+    "jumpingjack",
+    "lunge",
+    "squat"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_videos": [
+    "BNbF52zYRIM",
+    "bT2iY8IjEU0",
+    "oVD9LVET6EI",
+    "uzZM5VclA2k",
+    "W8mi0cbyKB0",
+    "yWJCwSf5iXM",
+    "LPmjFqNlDIw",
+    "lZ7sW0sW9K8",
+    "Q3_UY2HUey0",
+    "R1f94dzLd1w",
+    "NFJcRobCdoU",
+    "oN0mB5oLXHY",
+    "PlDqgNcJJ2U",
+    "UXTbsLzCHYU"
+  ],
+  "results": {
+    "baseline": {
+      "title": "베이스라인 MLP (원래 좌표)",
+      "window_acc_mean": 0.9523809523809522,
+      "window_acc_std": 0.005611432007203257,
+      "video_vote_acc_mean": 1.0,
+      "runs": [
+        0.958904109589041,
+        0.9530332681017613,
+        0.9452054794520548
+      ],
+      "confusion": [
+        [
+          761,
+          0,
+          25
+        ],
+        [
+          37,
+          357,
+          8
+        ],
+        [
+          0,
+          3,
+          342
+        ]
+      ],
+      "per_class": {
+        "jumpingjack": 0.9681933842239185,
+        "lunge": 0.8880597014925373,
+        "squat": 0.991304347826087
+      },
+      "per_video": {
+        "BNbF52zYRIM": 1.0,
+        "bT2iY8IjEU0": 1.0,
+        "oVD9LVET6EI": 1.0,
+        "uzZM5VclA2k": 1.0,
+        "W8mi0cbyKB0": 0.8461538461538461,
+        "yWJCwSf5iXM": 0.9469696969696969,
+        "LPmjFqNlDIw": 0.9814814814814815,
+        "lZ7sW0sW9K8": 0.6344086021505376,
+        "Q3_UY2HUey0": 1.0,
+        "R1f94dzLd1w": 0.9242424242424243,
+        "NFJcRobCdoU": 1.0,
+        "oN0mB5oLXHY": 1.0,
+        "PlDqgNcJJ2U": 0.8571428571428571,
+        "UXTbsLzCHYU": 1.0
+      }
+    },
+    "orient": {
+      "title": "MLP + 방향 정규화",
+      "window_acc_mean": 0.8636660143509459,
+      "window_acc_std": 0.009631326197151596,
+      "video_vote_acc_mean": 0.8809523809523809,
+      "runs": [
+        0.8512720156555773,
+        0.8747553816046967,
+        0.8649706457925636
+      ],
+      "confusion": [
+        [
+          759,
+          2,
+          25
+        ],
+        [
+          33,
+          225,
+          144
+        ],
+        [
+          2,
+          3,
+          340
+        ]
+      ],
+      "per_class": {
+        "jumpingjack": 0.9656488549618321,
+        "lunge": 0.5597014925373134,
+        "squat": 0.9855072463768116
+      },
+      "per_video": {
+        "BNbF52zYRIM": 1.0,
+        "bT2iY8IjEU0": 1.0,
+        "oVD9LVET6EI": 0.9863013698630136,
+        "uzZM5VclA2k": 1.0,
+        "W8mi0cbyKB0": 0.923076923076923,
+        "yWJCwSf5iXM": 0.8863636363636364,
+        "LPmjFqNlDIw": 0.9259259259259259,
+        "lZ7sW0sW9K8": 0.6881720430107526,
+        "Q3_UY2HUey0": 0.4878048780487805,
+        "R1f94dzLd1w": 0.3863636363636363,
+        "NFJcRobCdoU": 0.9382716049382717,
+        "oN0mB5oLXHY": 1.0,
+        "PlDqgNcJJ2U": 1.0,
+        "UXTbsLzCHYU": 1.0
+      }
+    },
+    "lstm_mirror": {
+      "title": "LSTM + 방향 정규화 + 좌우 반전",
+      "window_acc_mean": 0.9112850619699935,
+      "window_acc_std": 0.02060739595424827,
+      "video_vote_acc_mean": 0.9523809523809524,
+      "runs": [
+        0.9393346379647749,
+        0.9041095890410958,
+        0.8904109589041096
+      ],
+      "confusion": [
+        [
+          749,
+          7,
+          30
+        ],
+        [
+          5,
+          306,
+          91
+        ],
+        [
+          1,
+          2,
+          342
+        ]
+      ],
+      "per_class": {
+        "jumpingjack": 0.9529262086513995,
+        "lunge": 0.7611940298507462,
+        "squat": 0.991304347826087
+      },
+      "per_video": {
+        "BNbF52zYRIM": 0.8333333333333334,
+        "bT2iY8IjEU0": 0.8333333333333334,
+        "oVD9LVET6EI": 0.9726027397260273,
+        "uzZM5VclA2k": 1.0,
+        "W8mi0cbyKB0": 0.8974358974358975,
+        "yWJCwSf5iXM": 0.9242424242424243,
+        "LPmjFqNlDIw": 1.0,
+        "lZ7sW0sW9K8": 0.946236559139785,
+        "Q3_UY2HUey0": 0.47154471544715443,
+        "R1f94dzLd1w": 0.8030303030303031,
+        "NFJcRobCdoU": 0.9629629629629629,
+        "oN0mB5oLXHY": 1.0,
+        "PlDqgNcJJ2U": 1.0,
+        "UXTbsLzCHYU": 1.0
+      }
+    },
+    "final": {
+      "title": "최종: MLP + 방향 정규화 + 좌우 반전",
+      "window_acc_mean": 0.8930202217873452,
+      "window_acc_std": 0.03812560781787986,
+      "video_vote_acc_mean": 0.9047619047619048,
+      "runs": [
+        0.9256360078277887,
+        0.913894324853229,
+        0.8395303326810176
+      ],
+      "confusion": [
+        [
+          741,
+          7,
+          38
+        ],
+        [
+          1,
+          285,
+          116
+        ],
+        [
+          2,
+          0,
+          343
+        ]
+      ],
+      "per_class": {
+        "jumpingjack": 0.9427480916030534,
+        "lunge": 0.7089552238805971,
+        "squat": 0.9942028985507246
+      },
+      "per_video": {
+        "BNbF52zYRIM": 0.9166666666666666,
+        "bT2iY8IjEU0": 1.0,
+        "oVD9LVET6EI": 0.9726027397260274,
+        "uzZM5VclA2k": 1.0,
+        "W8mi0cbyKB0": 0.8547008547008548,
+        "yWJCwSf5iXM": 0.8409090909090908,
+        "LPmjFqNlDIw": 0.9814814814814815,
+        "lZ7sW0sW9K8": 1.0,
+        "Q3_UY2HUey0": 0.3658536585365853,
+        "R1f94dzLd1w": 0.7121212121212123,
+        "NFJcRobCdoU": 0.9753086419753085,
+        "oN0mB5oLXHY": 1.0,
+        "PlDqgNcJJ2U": 1.0,
+        "UXTbsLzCHYU": 1.0
+      }
+    }
+  }
+}

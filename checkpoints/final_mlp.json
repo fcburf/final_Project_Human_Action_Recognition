@@ -1,0 +1,37 @@
+{
+  "model": "ActionMLP (p3_train_mlp.py)",
+  "features": "orientation-normalized world keypoints (fp3.f_orient)",
+  "augmentation": "left-right mirror (fp5.mirror)",
+  "seq_length": 30,
+  "input_size": 2970,
+  "labels": {
+    "jumpingjack": 0,
+    "lunge": 1,
+    "squat": 2
+  },
+  "seed": 0,
+  "epochs": 30,
+  "train_videos": [
+    "2f5ryS2YCM8",
+    "33UV3Jl8wEk",
+    "5vKEoI1GyOo",
+    "7EowqXGhWXU",
+    "8WUe1MNvN8Y",
+    "B7VQJiVv3xw",
+    "CKcDiJnLaLY",
+    "H9GIaOK2vBc",
+    "Js8InNXNsK4",
+    "MpfeGnBFEo8",
+    "NFEMXF4Zwvc",
+    "Nm3cNG94bEs",
+    "O3q4X0apJuo",
+    "Q4QnlZs9PqI",
+    "Sur9V0r0VwA",
+    "dLM7ESPQpiM",
+    "dVjfUlXK93k",
+    "gKyCtTb_Y3E",
+    "hfFT28d3P5U",
+    "yg3KQQn3QWg"
+  ],
+  "cv_accuracy": "0.946 +- 0.047 (6-fold video CV x 3 seeds, results/mirror_experiment)"
+}
